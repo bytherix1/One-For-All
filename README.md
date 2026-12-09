@@ -1,1 +1,1 @@
-# one-for-all-mvp
+# one-for-all
