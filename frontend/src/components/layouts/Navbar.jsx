@@ -3,7 +3,7 @@ import { Link, NavLink } from "react-router-dom";
 const Navbar = () => {
   const navLinks = [
     { name: "Home", path: "/" },
-    { name: "Categories", path: "/categories" },
+    { name: "About", path: "/about" },
     { name: "Pricing", path: "/pricing" },
   ];
   return (
